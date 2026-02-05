@@ -1,0 +1,7 @@
+opencv-python
+ultralytics
+python-socketio
+eventlet
+numpy
+# super-gradients # Uncomment if using YOLO-NAS utils
+# onnxruntime # Uncomment if using ONNX utils
